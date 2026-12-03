@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+Backend/.env
+Backend/.env.*
+!Backend/.env.example
+frontend/Frontend/.env.local
+frontend/Frontend/.env.*.local
+node_modules/
+**/node_modules/
+frontend/Frontend/dist/
+Backend/coverage/
+Backend/.jest-cache/
+npm-debug.log*

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="806" height="550" viewBox="0 0 806 550" fill="none" role="img" aria-labelledby="title">
+  <title id="title">ProjectFlow — Plan clearly. Move together.</title>
+  <defs>
+    <linearGradient id="flow" x1="176" y1="145" x2="658" y2="458" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#536CFF"/>
+      <stop offset=".52" stop-color="#924AE9"/>
+      <stop offset="1" stop-color="#D435F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="806" height="550" fill="#130D24"/>
+  <g stroke="url(#flow)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M352.5 145.5h163v164h-163zM353 182.5h162M353 270.5h162"/>
+    <path d="M355 226c22-38 42-39 64 0-22 39-42 38-64 0Z"/>
+    <path d="M378 226c22-39 43-39 65 0-22 39-43 39-65 0Z"/>
+    <path d="M401 226c22-39 43-39 65 0-22 39-43 39-65 0Z"/>
+    <path d="M424 226c22-39 43-39 65 0-22 39-43 39-65 0Z"/>
+    <path d="M447 226c22-38 42-38 66 0-24 38-44 38-66 0Z"/>
+  </g>
+  <text x="403" y="393" text-anchor="middle" fill="url(#flow)" font-family="Georgia, 'Times New Roman', serif" font-size="84" font-weight="500" letter-spacing="-1.2">ProjectFlow</text>
+  <text x="403" y="458" text-anchor="middle" fill="url(#flow)" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="28" font-weight="400" letter-spacing="1.1">· PLAN CLEARLY. MOVE TOGETHER ·</text>
+</svg>
